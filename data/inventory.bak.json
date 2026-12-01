@@ -1,0 +1,1102 @@
+{
+  "lastUpdated": "2026-12-01T21:14:35.533Z",
+  "categories": [
+    {
+      "slug": "ladies-bags",
+      "name": "Ladies Bags",
+      "subcategories": []
+    },
+    {
+      "slug": "belts",
+      "name": "Belts",
+      "subcategories": [
+        "Men",
+        "Women"
+      ],
+      "brands": [
+        "Prada",
+        "Louis Vuitton",
+        "Christian Louboutin",
+        "burberry"
+      ]
+    },
+    {
+      "slug": "mens-footwear",
+      "name": "Men Footwear",
+      "subcategories": []
+    },
+    {
+      "slug": "womens-footwear",
+      "name": "Women Footwear",
+      "subcategories": [
+        "Flats",
+        "Sneakers",
+        "Heels"
+      ]
+    },
+    {
+      "slug": "men-clothing",
+      "name": "Men Clothing",
+      "subcategories": [
+        "T-Shirts",
+        "Polo",
+        "Hoodies",
+        "Jackets",
+        "Sweatshirts",
+        "Winterwear"
+      ]
+    },
+    {
+      "slug": "women-clothing",
+      "name": "Women Clothing",
+      "subcategories": [
+        "T-Shirts",
+        "Shirts",
+        "Coord Set",
+        "Jeans",
+        "Shorts",
+        "Winterwear"
+      ]
+    },
+    {
+      "slug": "jewellery",
+      "name": "Jewellery",
+      "subcategories": [
+        "Bracelets",
+        "Earrings",
+        "Necklace",
+        "Brooch",
+        "Hair Clips"
+      ],
+      "brands": [
+        "Valentino"
+      ]
+    },
+    {
+      "slug": "caps",
+      "name": "Caps",
+      "subcategories": []
+    },
+    {
+      "slug": "stoles",
+      "name": "Stoles",
+      "subcategories": [
+        "Summer Stoles",
+        "Winter Stoles"
+      ]
+    },
+    {
+      "slug": "sunglasses",
+      "name": "Sunglasses",
+      "subcategories": [
+        "Eyeglasses",
+        "Sunglasses"
+      ]
+    },
+    {
+      "slug": "laptop-bags",
+      "name": "Laptop Bags",
+      "subcategories": []
+    },
+    {
+      "slug": "wallets",
+      "name": "Wallets",
+      "subcategories": []
+    },
+    {
+      "slug": "backpacks",
+      "name": "Backpacks",
+      "subcategories": []
+    },
+    {
+      "slug": "duffles",
+      "name": "Duffles",
+      "subcategories": []
+    },
+    {
+      "slug": "messenger-bags",
+      "name": "Messenger Bags",
+      "subcategories": []
+    },
+    {
+      "slug": "test",
+      "name": "Test",
+      "subcategories": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "fafd236b-3d70-4977-a79b-c2cc1e27ba40",
+      "img": "/api/uploads/1796159675514-37c9087f-fill-test.jpg",
+      "category": "belts",
+      "subcategory": "",
+      "brand": "",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T21:14:35.518Z",
+      "updatedAt": "2026-12-01T21:14:35.518Z"
+    },
+    {
+      "id": "b7fc1524-1bb9-4dd4-8477-b4747a7a65b6",
+      "img": "/api/uploads/1796157369035-3ac674d6-sonu.webp",
+      "category": "belts",
+      "subcategory": "",
+      "brand": "Prada",
+      "sizes": [
+        "100",
+        "120"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T20:36:09.038Z",
+      "updatedAt": "2026-12-01T20:36:09.038Z"
+    },
+    {
+      "id": "7b691e12-5129-4999-9765-ca33846bb0d6",
+      "img": "/api/uploads/1796156856297-eb45e067-sonu-removebg-preview.png",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Valentino",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T20:27:36.304Z",
+      "updatedAt": "2026-12-01T20:27:36.304Z"
+    },
+    {
+      "id": "92106a0b-fb5b-4625-9494-105572b159a8",
+      "img": "/api/uploads/1796156856300-76e70ba2-sonu.webp",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Valentino",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T20:27:36.304Z",
+      "updatedAt": "2026-12-01T20:27:36.304Z"
+    },
+    {
+      "id": "8085a7b1-9eb8-4b22-8555-f13beaf23496",
+      "img": "/api/uploads/1796156856301-587ede53-layered-sneaker-display-in-sunli.png",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Valentino",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T20:27:36.304Z",
+      "updatedAt": "2026-12-01T20:27:36.304Z"
+    },
+    {
+      "id": "680a059b-02b5-4416-aa78-0e967b20388c",
+      "img": "/api/uploads/1796133987362-04ede426-ladies-bags-1.webp",
+      "category": "ladies-bags",
+      "subcategory": "",
+      "brand": "Michael Kors",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "1759642b-fd6e-4fec-b7de-a7ea2a9c2ec7",
+      "img": "/api/uploads/1796133988015-d2d15db8-ladies-bags-2.webp",
+      "category": "ladies-bags",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "394133a8-be70-45af-b3cb-bb366be4eee0",
+      "img": "/api/uploads/1796133988521-8717f5cb-ladies-bags-3.webp",
+      "category": "ladies-bags",
+      "subcategory": "",
+      "brand": "Coach",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "d481e78c-8a20-4120-bae3-773366f2e074",
+      "img": "/api/uploads/1796133989005-a80c19e7-ladies-bags-4.webp",
+      "category": "ladies-bags",
+      "subcategory": "",
+      "brand": "Longchamp",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "d34fc9c5-81c8-47a6-8230-5e4ce3583c1f",
+      "img": "/api/uploads/1796133989474-106a034d-ladies-bags-5.webp",
+      "category": "ladies-bags",
+      "subcategory": "",
+      "brand": "Kurt Geiger",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "41d3ec34-6439-41f3-a3f2-26605895c120",
+      "img": "/api/uploads/1796133990457-9056520b-belts-1.webp",
+      "category": "belts",
+      "subcategory": "Men",
+      "brand": "Burberry",
+      "sizes": [
+        "100",
+        "105",
+        "115"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "481c3674-65fa-46f1-b6c5-bea59608fb34",
+      "img": "/api/uploads/1796133990971-c78b4e4e-belts-2.webp",
+      "category": "belts",
+      "subcategory": "Women",
+      "brand": "Hermes",
+      "sizes": [
+        "95",
+        "100"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "fc7eef86-58f0-485d-a6bb-003063c63c69",
+      "img": "/api/uploads/1796133992386-91d42b40-belts-5.webp",
+      "category": "belts",
+      "subcategory": "Women",
+      "brand": "Prada",
+      "sizes": [
+        "85",
+        "90",
+        "95"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "2e807a43-fc30-4742-a2b8-f563bf441e06",
+      "img": "/api/uploads/1796133993103-ede14e52-mens-footwear-1.webp",
+      "category": "mens-footwear",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [
+        "42",
+        "43"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "e28a6a87-0f8d-4c4e-8d21-1c7b2bd4cd1e",
+      "img": "/api/uploads/1796133994228-e3c1df6b-mens-footwear-2.webp",
+      "category": "mens-footwear",
+      "subcategory": "",
+      "brand": "Balmain",
+      "sizes": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "870ed81b-df6e-4113-b4f7-80d6cfe27989",
+      "img": "/api/uploads/1796133994692-accfea06-mens-footwear-3.webp",
+      "category": "mens-footwear",
+      "subcategory": "",
+      "brand": "Gucci",
+      "sizes": [
+        "43",
+        "44"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "e978365e-0b6b-4fe4-8a40-6e32bab4b91a",
+      "img": "/api/uploads/1796133994983-d5da3cb4-mens-footwear-4.webp",
+      "category": "mens-footwear",
+      "subcategory": "",
+      "brand": "Christian Louboutin",
+      "sizes": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "41ad9c42-fa87-49a9-b27e-10a515981d8a",
+      "img": "/api/uploads/1796133995387-24385771-mens-footwear-5.webp",
+      "category": "mens-footwear",
+      "subcategory": "",
+      "brand": "Dior",
+      "sizes": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "e8fd618c-790b-4106-895f-729e0f8a9c30",
+      "img": "/api/uploads/1796133996070-11e7fe6b-womens-footwear-1.webp",
+      "category": "womens-footwear",
+      "subcategory": "Flats",
+      "brand": "Chanel",
+      "sizes": [
+        "36",
+        "37",
+        "39",
+        "40",
+        "41"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "3df84df7-a8b9-4931-a391-0299dc1449e3",
+      "img": "/api/uploads/1796133996709-5703fae6-womens-footwear-2.webp",
+      "category": "womens-footwear",
+      "subcategory": "Flats",
+      "brand": "Chloe",
+      "sizes": [
+        "37",
+        "38",
+        "40",
+        "41"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "fba038d4-360a-430b-8731-38d23e4e91b1",
+      "img": "/api/uploads/1796133997114-e77903b7-womens-footwear-3.webp",
+      "category": "womens-footwear",
+      "subcategory": "Flats",
+      "brand": "Hermes",
+      "sizes": [
+        "37",
+        "40"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "717c9e37-081c-41a9-9f40-d76e53d375df",
+      "img": "/api/uploads/1796133997611-a487b91c-womens-footwear-4.webp",
+      "category": "womens-footwear",
+      "subcategory": "Sneakers",
+      "brand": "Gucci",
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "40",
+        "42",
+        "43",
+        "44"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "4895067a-a863-4fd6-b3bd-f5bf34d300fc",
+      "img": "/api/uploads/1796133998037-0e719e61-womens-footwear-5.webp",
+      "category": "womens-footwear",
+      "subcategory": "Sneakers",
+      "brand": "Louis Vuitton",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "5b7e4153-aa79-4065-a894-26d4bae22431",
+      "img": "/api/uploads/1796133998611-3aead651-men-clothing-1.webp",
+      "category": "men-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Prada",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "94367c69-675c-4192-b490-79303c45b554",
+      "img": "/api/uploads/1796133999082-59d9f4ae-men-clothing-2.webp",
+      "category": "men-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Fendi",
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "d6173f1f-cf30-4e9b-a403-a63950a7c9ca",
+      "img": "/api/uploads/1796133999557-24f37024-men-clothing-3.webp",
+      "category": "men-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Burberry",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "c9cfd7e9-c9ee-4070-98cc-a425da2d1b3e",
+      "img": "/api/uploads/1796133999966-468a2f03-men-clothing-4.webp",
+      "category": "men-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Loewe",
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "d74631b7-c3d0-46ae-a86d-928ea691f781",
+      "img": "/api/uploads/1796134000449-44a80cd7-men-clothing-5.webp",
+      "category": "men-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Arcteryx",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "60be0a0c-35b3-4954-858e-7f45c9947459",
+      "img": "/api/uploads/1796134001444-b3121a37-women-clothing-1.avif",
+      "category": "women-clothing",
+      "subcategory": "Shirts",
+      "brand": "Dior",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "8ecca26f-5a72-4490-b877-af1643f01a2f",
+      "img": "/api/uploads/1796134002011-114dd871-women-clothing-2.avif",
+      "category": "women-clothing",
+      "subcategory": "Shirts",
+      "brand": "Burberry",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "9f1af0ea-81da-401c-830f-954b32de4f3a",
+      "img": "/api/uploads/1796134002524-17d40db3-women-clothing-3.webp",
+      "category": "women-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Chrome Heart",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "fec31546-2697-437b-9279-a35232231118",
+      "img": "/api/uploads/1796134002931-2adf7a79-women-clothing-4.webp",
+      "category": "women-clothing",
+      "subcategory": "Coord Set",
+      "brand": "Louis Vuitton",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "ed720caf-6093-4fcc-bbf5-58e2dba97262",
+      "img": "/api/uploads/1796134003378-da0e4b7c-women-clothing-5.webp",
+      "category": "women-clothing",
+      "subcategory": "T-Shirts",
+      "brand": "Loewe",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "432157a3-2776-4bbb-a4a4-1997c7f6b908",
+      "img": "/api/uploads/1796134004164-53aadd49-jewellery-1.webp",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Valentino",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T19:49:24.307Z"
+    },
+    {
+      "id": "22b2f791-6acb-4069-94c2-c69525b3aa17",
+      "img": "/api/uploads/1796134004675-75615206-jewellery-2.webp",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Bvlgari",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "366da247-97ff-4f85-9a0a-e63f530a0be1",
+      "img": "/api/uploads/1796134005187-ffb5b5b3-jewellery-3.webp",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Hermes",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "42620706-1126-4c66-9577-8baeb3d0d80d",
+      "img": "/api/uploads/1796134005611-aa0c1876-jewellery-4.webp",
+      "category": "jewellery",
+      "subcategory": "Necklace",
+      "brand": "Tiffany Co",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "c0001cfb-99e4-414c-82eb-50e3079153f3",
+      "img": "/api/uploads/1796134006108-2800b7bd-jewellery-5.webp",
+      "category": "jewellery",
+      "subcategory": "Bracelets",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "208c2399-cd06-45ea-b6b9-dc25506056a4",
+      "img": "/api/uploads/1796134006929-9f3a897e-caps-1.webp",
+      "category": "caps",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "787c34de-5b67-4cb7-99ef-a58031c2061a",
+      "img": "/api/uploads/1796134007545-3e2577c7-caps-2.webp",
+      "category": "caps",
+      "subcategory": "",
+      "brand": "Fendi",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "c910a7a0-b334-4abd-9f30-37a6d64fc93d",
+      "img": "/api/uploads/1796134008055-933059b2-caps-3.webp",
+      "category": "caps",
+      "subcategory": "",
+      "brand": "Prada",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "9a418a25-b335-4b55-b516-3e89cee52666",
+      "img": "/api/uploads/1796134008546-e3166188-caps-4.webp",
+      "category": "caps",
+      "subcategory": "",
+      "brand": "Hermes",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "e1039afb-bc17-4506-affb-5d67e5d0fa6a",
+      "img": "/api/uploads/1796134009143-422982cd-caps-5.webp",
+      "category": "caps",
+      "subcategory": "",
+      "brand": "Coach",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "f537866a-409f-483b-9ee0-196e837773a2",
+      "img": "/api/uploads/1796134009794-c98f424e-stoles-1.webp",
+      "category": "stoles",
+      "subcategory": "Winter Stoles",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "4adf6bf2-adac-4d0e-a5d0-0197b61b45be",
+      "img": "/api/uploads/1796134010306-6502be19-stoles-2.webp",
+      "category": "stoles",
+      "subcategory": "Winter Stoles",
+      "brand": "Gucci",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "de1dadf9-4d62-4db2-8b9f-1eca502b661a",
+      "img": "/api/uploads/1796134010769-0e8acae3-stoles-3.webp",
+      "category": "stoles",
+      "subcategory": "Winter Stoles",
+      "brand": "Burberry",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "8e91aef9-d132-4143-a013-31c171747c3d",
+      "img": "/api/uploads/1796134011350-b6a243ec-stoles-4.webp",
+      "category": "stoles",
+      "subcategory": "Winter Stoles",
+      "brand": "Fendi",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "beefdbc1-68e6-4ac4-812e-a393e52f6686",
+      "img": "/api/uploads/1796134011739-ddeda905-stoles-5.avif",
+      "category": "stoles",
+      "subcategory": "Winter Stoles",
+      "brand": "Dior",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "5721018d-6d8b-43c6-b58b-481e6ab70003",
+      "img": "/api/uploads/1796134012325-9005d61d-sunglasses-1.webp",
+      "category": "sunglasses",
+      "subcategory": "Sunglasses",
+      "brand": "Bottega Veneta",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "b28b7bd8-a600-47bb-b734-b2692a095252",
+      "img": "/api/uploads/1796134012712-9a54688d-sunglasses-2.webp",
+      "category": "sunglasses",
+      "subcategory": "Sunglasses",
+      "brand": "Tom Ford",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "2c688e27-4cd2-472f-918f-211367658757",
+      "img": "/api/uploads/1796134013173-9c3c18e4-sunglasses-3.webp",
+      "category": "sunglasses",
+      "subcategory": "Sunglasses",
+      "brand": "Prada",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "6e380f5f-6559-45bc-94af-57a9728667d7",
+      "img": "/api/uploads/1796134013584-c688491f-sunglasses-4.webp",
+      "category": "sunglasses",
+      "subcategory": "Sunglasses",
+      "brand": "Cartier",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "8b6d942f-2200-40a4-a4ea-e94bda65ee8b",
+      "img": "/api/uploads/1796134014094-046f204b-sunglasses-5.webp",
+      "category": "sunglasses",
+      "subcategory": "Sunglasses",
+      "brand": "Chanel",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "68311951-14b4-4c76-a6d8-b01a2ad33939",
+      "img": "/api/uploads/1796134014938-8aba8d65-laptop-bags-1.webp",
+      "category": "laptop-bags",
+      "subcategory": "",
+      "brand": "Karl Lagerfeld",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "f7108bb3-9732-400c-9c1c-cc4519bafa53",
+      "img": "/api/uploads/1796134015325-f5a7b060-laptop-bags-2.webp",
+      "category": "laptop-bags",
+      "subcategory": "",
+      "brand": "Montblanc",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "60442191-ec59-41b6-b52e-34c09a109af9",
+      "img": "/api/uploads/1796134015949-e77b6a6c-laptop-bags-3.webp",
+      "category": "laptop-bags",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "4f0ec369-fd03-4fc6-8841-5e6b9c1301db",
+      "img": "/api/uploads/1796134016380-fa3e88c5-laptop-bags-4.webp",
+      "category": "laptop-bags",
+      "subcategory": "",
+      "brand": "Goyard",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "b84813b3-1ab7-44e7-9e50-d25e09373453",
+      "img": "/api/uploads/1796134016892-eca36e1f-laptop-bags-5.webp",
+      "category": "laptop-bags",
+      "subcategory": "",
+      "brand": "Amiri",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "7764207f-ed68-4a7a-8951-36e2dfd7f32a",
+      "img": "/api/uploads/1796134017631-fdb9380c-wallets-1.webp",
+      "category": "wallets",
+      "subcategory": "",
+      "brand": "Salvatore Ferragamo",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "b73752c4-d10c-4ab8-b734-9f56313912c2",
+      "img": "/api/uploads/1796134018091-58b57c8b-wallets-2.webp",
+      "category": "wallets",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "00eb08ad-8b38-41ad-9cd4-a9f25f8f9ea6",
+      "img": "/api/uploads/1796134018742-6db31cfa-wallets-3.webp",
+      "category": "wallets",
+      "subcategory": "",
+      "brand": "Gucci",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "0fbc008d-e27b-4e54-872a-8ae37625f3bc",
+      "img": "/api/uploads/1796134019216-5f9340aa-wallets-4.webp",
+      "category": "wallets",
+      "subcategory": "",
+      "brand": "Goyard",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "48182e1f-c40c-4ea4-9dc5-71639b8f54f3",
+      "img": "/api/uploads/1796134019728-5ff2aadb-wallets-5.webp",
+      "category": "wallets",
+      "subcategory": "",
+      "brand": "Coach",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "30e103d3-3a0f-48f5-b1fd-2a99217b1da0",
+      "img": "/api/uploads/1796134020465-9b7d1470-backpacks-1.webp",
+      "category": "backpacks",
+      "subcategory": "",
+      "brand": "Goyard",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "6eca94a2-3103-414f-ba80-e1acfaed11bf",
+      "img": "/api/uploads/1796134020962-abf19e3f-backpacks-2.webp",
+      "category": "backpacks",
+      "subcategory": "",
+      "brand": "Dior",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "0047cd62-146e-4f75-9e19-06654667b3cf",
+      "img": "/api/uploads/1796134021478-51a2553a-backpacks-3.webp",
+      "category": "backpacks",
+      "subcategory": "",
+      "brand": "Gucci",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "d283bf77-5a23-4a6b-8f06-58fdf19db246",
+      "img": "/api/uploads/1796134021894-22c6e78b-backpacks-4.webp",
+      "category": "backpacks",
+      "subcategory": "",
+      "brand": "Versace",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "ebeee53b-da93-42c5-ad6f-39b39314b680",
+      "img": "/api/uploads/1796134022209-031faeaa-backpacks-5.webp",
+      "category": "backpacks",
+      "subcategory": "",
+      "brand": "Michael Kors",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "7bf3e194-0427-4426-8a38-33e2753ceb0a",
+      "img": "/api/uploads/1796134022902-b591c492-duffles-1.webp",
+      "category": "duffles",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "f40af3ed-e862-4da9-8822-038f752fad7d",
+      "img": "/api/uploads/1796134023321-a23b9975-duffles-2.webp",
+      "category": "duffles",
+      "subcategory": "",
+      "brand": "Goyard",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "c6e83d6d-a7f0-4b11-b39c-deac0bc54df1",
+      "img": "/api/uploads/1796134023731-67db449c-duffles-3.webp",
+      "category": "duffles",
+      "subcategory": "",
+      "brand": "Coach",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "f8800ac3-d2e3-400d-abdc-64c501aa1f90",
+      "img": "/api/uploads/1796134024202-2ceb5bff-duffles-4.webp",
+      "category": "duffles",
+      "subcategory": "",
+      "brand": "Celine",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "cfe6be79-2e44-4602-a2db-b884dd91d1d3",
+      "img": "/api/uploads/1796134024716-cc44e5e9-duffles-5.webp",
+      "category": "duffles",
+      "subcategory": "",
+      "brand": "Goyard",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "f4fcb606-2ca2-44bd-9bf8-e8865c43772e",
+      "img": "/api/uploads/1796134025337-0c4a5351-messenger-bags-1.webp",
+      "category": "messenger-bags",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "2cb9c0a8-729e-4fdc-a7fa-009e0b2a03e1",
+      "img": "/api/uploads/1796134025774-0763f0ad-messenger-bags-2.webp",
+      "category": "messenger-bags",
+      "subcategory": "",
+      "brand": "Kenzo",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "ca269f0a-9437-437c-aa44-fc15f0847d0c",
+      "img": "/api/uploads/1796134026315-ccd9a185-messenger-bags-3.webp",
+      "category": "messenger-bags",
+      "subcategory": "",
+      "brand": "Coach",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "94524596-cea2-4c91-9a37-ca8516aa520c",
+      "img": "/api/uploads/1796134026900-8a9aa73c-messenger-bags-4.webp",
+      "category": "messenger-bags",
+      "subcategory": "",
+      "brand": "Armani",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    },
+    {
+      "id": "505d59f8-eb48-4be9-a1c4-cf5582f0db94",
+      "img": "/api/uploads/1796134027332-1e8d08c0-messenger-bags-5.webp",
+      "category": "messenger-bags",
+      "subcategory": "",
+      "brand": "Louis Vuitton",
+      "sizes": [],
+      "inStock": true,
+      "createdAt": "2026-12-01T14:07:07.334Z",
+      "updatedAt": "2026-12-01T14:07:07.334Z"
+    }
+  ]
+}
